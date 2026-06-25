@@ -1,0 +1,20 @@
+{
+  "name": "tweakslides",
+  "interface": {
+    "displayName": "TweakSlides"
+  },
+  "plugins": [
+    {
+      "name": "tweakslides",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tweakslides"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

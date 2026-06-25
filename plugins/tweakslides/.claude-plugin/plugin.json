@@ -1,0 +1,11 @@
+{
+  "name": "tweakslides",
+  "description": "Create editable TweakSlides decks through the safe proposal workflow.",
+  "author": {
+    "name": "TweakSlides",
+    "email": "hi@tweakslides.com",
+    "url": "https://tweakslides.com"
+  },
+  "homepage": "https://tweakslides.com",
+  "repository": "https://github.com/tweakslides/skills"
+}

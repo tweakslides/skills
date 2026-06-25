@@ -1,0 +1,4 @@
+interface:
+  display_name: "TweakSlides"
+  short_description: "Create TweakSlides decks from chat or notes"
+  default_prompt: "Use $tweakslides to create a presentation from this chat in TweakSlides."

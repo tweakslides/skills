@@ -1,0 +1,29 @@
+{
+  "name": "tweakslides",
+  "version": "0.1.0",
+  "description": "Create editable TweakSlides decks through the safe proposal workflow.",
+  "author": {
+    "name": "TweakSlides",
+    "email": "hi@tweakslides.com",
+    "url": "https://tweakslides.com"
+  },
+  "homepage": "https://tweakslides.com",
+  "repository": "https://github.com/tweakslides/skills",
+  "keywords": ["presentations", "slides", "markdown", "deck", "productivity"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TweakSlides",
+    "shortDescription": "Create editable Markdown-native decks",
+    "longDescription": "Create and revise TweakSlides presentations through the safe tokenless proposal flow. Agents send DeckIR proposals to app.tweakslides.com for user review before creation or replacement.",
+    "developerName": "TweakSlides",
+    "category": "Productivity",
+    "capabilities": ["Write", "Interactive"],
+    "websiteURL": "https://tweakslides.com",
+    "defaultPrompt": [
+      "Create a TweakSlides deck from this chat.",
+      "Turn these notes into a TweakSlides proposal.",
+      "Revise this deck in TweakSlides."
+    ],
+    "brandColor": "#7C3AED"
+  }
+}
